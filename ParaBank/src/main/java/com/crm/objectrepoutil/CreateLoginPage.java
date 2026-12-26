@@ -42,9 +42,7 @@ public class CreateLoginPage {
 		return this.login;
 	}
 	
-	public WebElement getatm() {
-		return this.atm;
-	}
+	
 	
 	
 	public void navToRegister() {
