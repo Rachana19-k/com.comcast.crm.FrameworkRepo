@@ -19,6 +19,9 @@ public class CreateLoginPage {
 	@FindBy(xpath="//input[@value='Log In']")
 	private WebElement login;
 	
+	@FindBy(xpath="//li[text()='ATM Services']")
+	private WebElement atm; 
+	
 	public CreateLoginPage(WebDriver driver) {
 		PageFactory.initElements(driver,this);
 	}
@@ -37,6 +40,10 @@ public class CreateLoginPage {
 
 	public WebElement getLogin() {
 		return this.login;
+	}
+	
+	public WebElement getatm() {
+		return this.atm;
 	}
 	
 	
