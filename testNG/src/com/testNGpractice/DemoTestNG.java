@@ -24,7 +24,12 @@ public class DemoTestNG {
 	public void Login() {	
 		System.out.println("Login the application");
 		}
-	
+	///
+	///
+	private void syso() {
+		// TODO Auto-generated method stub
+
+	}
 	@Test
 	
 	@AfterClass
